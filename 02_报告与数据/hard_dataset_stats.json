@@ -1,0 +1,26 @@
+{
+  "src_images": 5987,
+  "hard_images": 6836,
+  "hard_labels": 6836,
+  "added_by_kind": {
+    "FP_empty": 524,
+    "TP_weak": 177,
+    "TP_sahi_only": 42,
+    "FN_all": 106
+  },
+  "total_by_kind": {
+    "TP_base": 4897,
+    "FP_empty": 786,
+    "TN": 422,
+    "TP_weak": 354,
+    "FP_mis": 81,
+    "TP_sahi_only": 84,
+    "FN_all": 212
+  },
+  "extra_rule": {
+    "FP_empty": 2,
+    "TP_weak": 1,
+    "TP_sahi_only": 1,
+    "FN_all": 1
+  }
+}

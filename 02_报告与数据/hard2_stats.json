@@ -1,0 +1,15 @@
+{
+  "total": 6899,
+  "added": {
+    "FP_empty": 262,
+    "TP_weak": 354,
+    "TP_sahi_only": 84,
+    "FN_all": 212
+  },
+  "extra_rule": {
+    "FP_empty": 1,
+    "TP_weak": 2,
+    "TP_sahi_only": 2,
+    "FN_all": 2
+  }
+}

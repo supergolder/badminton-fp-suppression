@@ -1,0 +1,157 @@
+{
+  "FL01": {
+    "TP_base": 372,
+    "FP_empty": 83,
+    "TN": 63,
+    "TP_weak": 37,
+    "FP_mis": 4,
+    "TP_sahi_only": 5,
+    "FN_all": 10
+  },
+  "_ALL": {
+    "TP_base": 4897,
+    "FP_empty": 262,
+    "TN": 422,
+    "TP_weak": 177,
+    "FP_mis": 81,
+    "TP_sahi_only": 42,
+    "FN_all": 106
+  },
+  "FL02": {
+    "TP_base": 703,
+    "TP_weak": 14,
+    "FP_empty": 8,
+    "TN": 26,
+    "FN_all": 2,
+    "FP_mis": 4,
+    "TP_sahi_only": 3
+  },
+  "FL03": {
+    "TP_base": 334,
+    "FP_mis": 4,
+    "TP_weak": 4,
+    "FP_empty": 6,
+    "TN": 1
+  },
+  "FL03a": {
+    "TP_base": 333,
+    "FP_mis": 4,
+    "TP_weak": 5,
+    "FP_empty": 6,
+    "TN": 1
+  },
+  "FL05": {
+    "TP_base": 327,
+    "TP_weak": 24,
+    "FP_mis": 26,
+    "TP_sahi_only": 6,
+    "TN": 6,
+    "FP_empty": 20
+  },
+  "FR01": {
+    "TN": 51,
+    "FN_all": 34,
+    "TP_weak": 20,
+    "TP_base": 245,
+    "TP_sahi_only": 5,
+    "FP_mis": 7
+  },
+  "FR02": {
+    "TP_base": 274,
+    "FP_mis": 1,
+    "FP_empty": 21,
+    "TN": 49,
+    "FN_all": 14,
+    "TP_sahi_only": 5,
+    "TP_weak": 3
+  },
+  "FR03": {
+    "TP_base": 219,
+    "TP_weak": 4,
+    "FP_mis": 4,
+    "FN_all": 1
+  },
+  "FR04": {
+    "TP_base": 168,
+    "TP_weak": 9,
+    "FN_all": 5,
+    "FP_mis": 8,
+    "TP_sahi_only": 6,
+    "TN": 6,
+    "FP_empty": 10
+  },
+  "FR04a": {
+    "TP_base": 168,
+    "TP_weak": 9,
+    "FN_all": 7,
+    "FP_mis": 6,
+    "TP_sahi_only": 6,
+    "TN": 6,
+    "FP_empty": 10
+  },
+  "LL01": {
+    "FP_mis": 8,
+    "TP_weak": 21,
+    "TP_base": 233,
+    "FN_all": 23,
+    "TN": 36,
+    "FP_empty": 1,
+    "TP_sahi_only": 1
+  },
+  "LL02": {
+    "TN": 45,
+    "FP_empty": 11,
+    "TP_base": 180,
+    "FN_all": 2,
+    "TP_weak": 1
+  },
+  "LL02a": {
+    "TN": 46,
+    "FP_empty": 10,
+    "TP_base": 181,
+    "FN_all": 2
+  },
+  "LL03": {
+    "TP_base": 202,
+    "TP_weak": 1
+  },
+  "LL04": {
+    "TP_base": 161,
+    "TP_sahi_only": 2,
+    "FN_all": 1
+  },
+  "LR02": {
+    "TP_base": 112,
+    "TP_weak": 5,
+    "TN": 28,
+    "FP_empty": 28,
+    "FN_all": 1,
+    "FP_mis": 2,
+    "TP_sahi_only": 1
+  },
+  "LR02a": {
+    "TP_base": 114,
+    "TP_weak": 3,
+    "TN": 19,
+    "FP_empty": 37,
+    "FP_mis": 3,
+    "TP_sahi_only": 1
+  },
+  "LR03": {
+    "TP_base": 155,
+    "TP_weak": 9,
+    "FN_all": 1
+  },
+  "LR04": {
+    "TP_base": 220,
+    "TP_weak": 7,
+    "TP_sahi_only": 1
+  },
+  "LR05": {
+    "TP_base": 196,
+    "TP_weak": 1,
+    "FN_all": 3,
+    "FP_empty": 11,
+    "TN": 39
+  }
+}

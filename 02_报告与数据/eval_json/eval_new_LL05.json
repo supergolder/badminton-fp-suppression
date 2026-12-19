@@ -1,0 +1,290 @@
+{
+  "video": "LL05",
+  "weights": "D:/AI-Projects/yolo/hardmine/runs/badminton_hard_1117/weights/best.pt",
+  "raw_top1": {
+    "n": 154,
+    "gt_ball_frames": 125,
+    "gt_empty_frames": 29,
+    "TP": 120,
+    "FN": 5,
+    "FP_ball(mislocalized)": 0,
+    "FP_empty(no-ball frame)": 10,
+    "TN": 19,
+    "precision": 0.9231,
+    "recall": 0.96,
+    "F1": 0.9412,
+    "accuracy": 0.9026,
+    "empty_frame_FP_rate": 0.3448
+  },
+  "track_filtered": {
+    "n": 154,
+    "gt_ball_frames": 125,
+    "gt_empty_frames": 29,
+    "TP": 125,
+    "FN": 0,
+    "FP_ball(mislocalized)": 0,
+    "FP_empty(no-ball frame)": 13,
+    "TN": 16,
+    "precision": 0.9058,
+    "recall": 1.0,
+    "F1": 0.9506,
+    "accuracy": 0.9156,
+    "empty_frame_FP_rate": 0.4483
+  },
+  "raw_errors_sample": [
+    [
+      51,
+      "FN",
+      null,
+      [
+        345,
+        464
+      ]
+    ],
+    [
+      52,
+      "FN",
+      null,
+      [
+        344,
+        483
+      ]
+    ],
+    [
+      53,
+      "FN",
+      null,
+      [
+        342,
+        501
+      ]
+    ],
+    [
+      54,
+      "FN",
+      null,
+      [
+        341,
+        513
+      ]
+    ],
+    [
+      55,
+      "FN",
+      null,
+      [
+        336,
+        542
+      ]
+    ],
+    [
+      126,
+      "FP_empty",
+      [
+        376,
+        1075
+      ],
+      null
+    ],
+    [
+      127,
+      "FP_empty",
+      [
+        376,
+        1075
+      ],
+      null
+    ],
+    [
+      128,
+      "FP_empty",
+      [
+        377,
+        1074
+      ],
+      null
+    ],
+    [
+      129,
+      "FP_empty",
+      [
+        377,
+        1075
+      ],
+      null
+    ],
+    [
+      130,
+      "FP_empty",
+      [
+        377,
+        1075
+      ],
+      null
+    ],
+    [
+      132,
+      "FP_empty",
+      [
+        377,
+        1075
+      ],
+      null
+    ],
+    [
+      133,
+      "FP_empty",
+      [
+        377,
+        1075
+      ],
+      null
+    ],
+    [
+      134,
+      "FP_empty",
+      [
+        377,
+        1075
+      ],
+      null
+    ],
+    [
+      135,
+      "FP_empty",
+      [
+        377,
+        1075
+      ],
+      null
+    ],
+    [
+      138,
+      "FP_empty",
+      [
+        377,
+        1075
+      ],
+      null
+    ]
+  ],
+  "filtered_errors_sample": [
+    [
+      126,
+      "FP_empty",
+      [
+        376,
+        1075
+      ],
+      null
+    ],
+    [
+      127,
+      "FP_empty",
+      [
+        376,
+        1075
+      ],
+      null
+    ],
+    [
+      128,
+      "FP_empty",
+      [
+        377,
+        1074
+      ],
+      null
+    ],
+    [
+      129,
+      "FP_empty",
+      [
+        377,
+        1075
+      ],
+      null
+    ],
+    [
+      130,
+      "FP_empty",
+      [
+        377,
+        1075
+      ],
+      null
+    ],
+    [
+      131,
+      "FP_empty",
+      [
+        377,
+        1075
+      ],
+      null
+    ],
+    [
+      132,
+      "FP_empty",
+      [
+        377,
+        1075
+      ],
+      null
+    ],
+    [
+      133,
+      "FP_empty",
+      [
+        377,
+        1075
+      ],
+      null
+    ],
+    [
+      134,
+      "FP_empty",
+      [
+        377,
+        1075
+      ],
+      null
+    ],
+    [
+      135,
+      "FP_empty",
+      [
+        377,
+        1075
+      ],
+      null
+    ],
+    [
+      136,
+      "FP_empty",
+      [
+        377,
+        1075
+      ],
+      null
+    ],
+    [
+      137,
+      "FP_empty",
+      [
+        377,
+        1075
+      ],
+      null
+    ],
+    [
+      138,
+      "FP_empty",
+      [
+        377,
+        1075
+      ],
+      null
+    ]
+  ]
+}

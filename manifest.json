@@ -1,0 +1,346 @@
+{
+  "files": 85,
+  "total_MB": 127.0,
+  "items": [
+    {
+      "file": "01_汇报PPT/DESIGN.md",
+      "size_MB": 0.01
+    },
+    {
+      "file": "01_汇报PPT/羽毛球检测误检抑制与泛化验证.pptx",
+      "size_MB": 2.53
+    },
+    {
+      "file": "01_汇报PPT/羽毛球检测误检抑制与泛化验证_简要版.pptx",
+      "size_MB": 0.88
+    },
+    {
+      "file": "02_报告与数据/blind_csv/new_FLB1_filtered.csv",
+      "size_MB": 0.03
+    },
+    {
+      "file": "02_报告与数据/blind_csv/new_FLB1_raw.csv",
+      "size_MB": 0.03
+    },
+    {
+      "file": "02_报告与数据/blind_csv/new_FRB1_filtered.csv",
+      "size_MB": 0.03
+    },
+    {
+      "file": "02_报告与数据/blind_csv/new_FRB1_raw.csv",
+      "size_MB": 0.02
+    },
+    {
+      "file": "02_报告与数据/blind_csv/new_LLB1_filtered.csv",
+      "size_MB": 0.01
+    },
+    {
+      "file": "02_报告与数据/blind_csv/new_LLB1_raw.csv",
+      "size_MB": 0.01
+    },
+    {
+      "file": "02_报告与数据/blind_csv/new_LRB1_filtered.csv",
+      "size_MB": 0.01
+    },
+    {
+      "file": "02_报告与数据/blind_csv/new_LRB1_raw.csv",
+      "size_MB": 0.01
+    },
+    {
+      "file": "02_报告与数据/blind_csv/old_FLB1_filtered.csv",
+      "size_MB": 0.04
+    },
+    {
+      "file": "02_报告与数据/blind_csv/old_FLB1_raw.csv",
+      "size_MB": 0.03
+    },
+    {
+      "file": "02_报告与数据/blind_csv/old_FRB1_filtered.csv",
+      "size_MB": 0.03
+    },
+    {
+      "file": "02_报告与数据/blind_csv/old_FRB1_raw.csv",
+      "size_MB": 0.02
+    },
+    {
+      "file": "02_报告与数据/blind_csv/old_LLB1_filtered.csv",
+      "size_MB": 0.01
+    },
+    {
+      "file": "02_报告与数据/blind_csv/old_LLB1_raw.csv",
+      "size_MB": 0.01
+    },
+    {
+      "file": "02_报告与数据/blind_csv/old_LRB1_filtered.csv",
+      "size_MB": 0.01
+    },
+    {
+      "file": "02_报告与数据/blind_csv/old_LRB1_raw.csv",
+      "size_MB": 0.01
+    },
+    {
+      "file": "02_报告与数据/blind_gt/FLB1_gt.csv",
+      "size_MB": 0.03
+    },
+    {
+      "file": "02_报告与数据/blind_gt/FRB1_gt.csv",
+      "size_MB": 0.02
+    },
+    {
+      "file": "02_报告与数据/blind_gt/LLB1_gt.csv",
+      "size_MB": 0.01
+    },
+    {
+      "file": "02_报告与数据/blind_gt/LRB1_gt.csv",
+      "size_MB": 0.01
+    },
+    {
+      "file": "02_报告与数据/eval_csv/new_FL04_filtered.csv",
+      "size_MB": 0.01
+    },
+    {
+      "file": "02_报告与数据/eval_csv/new_FL04_raw.csv",
+      "size_MB": 0.01
+    },
+    {
+      "file": "02_报告与数据/eval_csv/new_FR05_filtered.csv",
+      "size_MB": 0.01
+    },
+    {
+      "file": "02_报告与数据/eval_csv/new_FR05_raw.csv",
+      "size_MB": 0.01
+    },
+    {
+      "file": "02_报告与数据/eval_csv/new_LL05_filtered.csv",
+      "size_MB": 0.01
+    },
+    {
+      "file": "02_报告与数据/eval_csv/new_LL05_raw.csv",
+      "size_MB": 0.0
+    },
+    {
+      "file": "02_报告与数据/eval_csv/new_LR01_filtered.csv",
+      "size_MB": 0.01
+    },
+    {
+      "file": "02_报告与数据/eval_csv/new_LR01_raw.csv",
+      "size_MB": 0.01
+    },
+    {
+      "file": "02_报告与数据/eval_json/eval_new_FL04.json",
+      "size_MB": 0.0
+    },
+    {
+      "file": "02_报告与数据/eval_json/eval_new_FR05.json",
+      "size_MB": 0.01
+    },
+    {
+      "file": "02_报告与数据/eval_json/eval_new_LL05.json",
+      "size_MB": 0.0
+    },
+    {
+      "file": "02_报告与数据/eval_json/eval_new_LR01.json",
+      "size_MB": 0.0
+    },
+    {
+      "file": "02_报告与数据/eval_json/eval_old_FL04.json",
+      "size_MB": 0.0
+    },
+    {
+      "file": "02_报告与数据/eval_json/eval_old_FR05.json",
+      "size_MB": 0.0
+    },
+    {
+      "file": "02_报告与数据/eval_json/eval_old_LL05.json",
+      "size_MB": 0.0
+    },
+    {
+      "file": "02_报告与数据/eval_json/eval_old_LR01.json",
+      "size_MB": 0.0
+    },
+    {
+      "file": "02_报告与数据/eval_val_compare_旧权重.csv",
+      "size_MB": 0.0
+    },
+    {
+      "file": "02_报告与数据/hard2_stats.json",
+      "size_MB": 0.0
+    },
+    {
+      "file": "02_报告与数据/hard_dataset_stats.json",
+      "size_MB": 0.0
+    },
+    {
+      "file": "02_报告与数据/RESULTS_ACCEPTANCE.md",
+      "size_MB": 0.02
+    },
+    {
+      "file": "02_报告与数据/RESULTS_轨迹过滤.md",
+      "size_MB": 0.01
+    },
+    {
+      "file": "02_报告与数据/scan_summary.json",
+      "size_MB": 0.0
+    },
+    {
+      "file": "02_报告与数据/scan_train.csv",
+      "size_MB": 0.48
+    },
+    {
+      "file": "02_报告与数据/score_old_new.csv",
+      "size_MB": 0.0
+    },
+    {
+      "file": "02_报告与数据/val_compare_old_vs_new.csv",
+      "size_MB": 0.0
+    },
+    {
+      "file": "02_报告与数据/指标对比.csv",
+      "size_MB": 0.0
+    },
+    {
+      "file": "03_模型权重/best_finetuned.pt",
+      "size_MB": 22.51
+    },
+    {
+      "file": "03_模型权重/best_hardmine.pt",
+      "size_MB": 22.5
+    },
+    {
+      "file": "04_视频与图片/空帧误检对比/FL04_emptyFP_old_vs_new.mp4",
+      "size_MB": 7.47
+    },
+    {
+      "file": "04_视频与图片/空帧误检对比/FL04_keyframes.jpg",
+      "size_MB": 0.49
+    },
+    {
+      "file": "04_视频与图片/空帧误检对比/FL9S_f0098.png",
+      "size_MB": 0.84
+    },
+    {
+      "file": "04_视频与图片/空帧误检对比/FL9S_keyframes.jpg",
+      "size_MB": 0.71
+    },
+    {
+      "file": "04_视频与图片/空帧误检对比/FL9S_old_vs_new_raw.mp4",
+      "size_MB": 15.69
+    },
+    {
+      "file": "04_视频与图片/空帧误检对比/FR05_emptyFP_old_vs_new.mp4",
+      "size_MB": 7.06
+    },
+    {
+      "file": "04_视频与图片/空帧误检对比/FR05_keyframes.jpg",
+      "size_MB": 0.33
+    },
+    {
+      "file": "04_视频与图片/空帧误检对比/LL05_emptyFP_old_vs_new.mp4",
+      "size_MB": 3.77
+    },
+    {
+      "file": "04_视频与图片/空帧误检对比/LL05_f0132.png",
+      "size_MB": 0.83
+    },
+    {
+      "file": "04_视频与图片/空帧误检对比/LL05_f0145.png",
+      "size_MB": 0.78
+    },
+    {
+      "file": "04_视频与图片/空帧误检对比/LL05_keyframes.jpg",
+      "size_MB": 0.83
+    },
+    {
+      "file": "04_视频与图片/空帧误检对比/LR01_emptyFP_old_vs_new.mp4",
+      "size_MB": 4.58
+    },
+    {
+      "file": "04_视频与图片/空帧误检对比/LR01_keyframes.jpg",
+      "size_MB": 0.14
+    },
+    {
+      "file": "04_视频与图片/训练图表/PR曲线.png",
+      "size_MB": 0.08
+    },
+    {
+      "file": "04_视频与图片/训练图表/混淆矩阵.png",
+      "size_MB": 0.1
+    },
+    {
+      "file": "04_视频与图片/训练图表/训练曲线图.png",
+      "size_MB": 0.37
+    },
+    {
+      "file": "04_视频与图片/轨迹过滤/demo_9s_filtered.mp4",
+      "size_MB": 15.91
+    },
+    {
+      "file": "04_视频与图片/轨迹过滤/demo_9s_frame0098.png",
+      "size_MB": 1.25
+    },
+    {
+      "file": "04_视频与图片/轨迹过滤/FL04_filtered.mp4",
+      "size_MB": 8.19
+    },
+    {
+      "file": "04_视频与图片/轨迹过滤/FL04_raw_top1.mp4",
+      "size_MB": 8.08
+    },
+    {
+      "file": "05_源码/hardmine/blind_eval.py",
+      "size_MB": 0.0
+    },
+    {
+      "file": "05_源码/hardmine/blind_gt.py",
+      "size_MB": 0.01
+    },
+    {
+      "file": "05_源码/hardmine/blind_score.py",
+      "size_MB": 0.0
+    },
+    {
+      "file": "05_源码/hardmine/build_hard_dataset.py",
+      "size_MB": 0.0
+    },
+    {
+      "file": "05_源码/hardmine/eval_weights.py",
+      "size_MB": 0.01
+    },
+    {
+      "file": "05_源码/hardmine/make_fl9s_video.py",
+      "size_MB": 0.01
+    },
+    {
+      "file": "05_源码/hardmine/make_fp_video.py",
+      "size_MB": 0.01
+    },
+    {
+      "file": "05_源码/hardmine/scan_train.py",
+      "size_MB": 0.01
+    },
+    {
+      "file": "05_源码/hardmine/train_hard.py",
+      "size_MB": 0.0
+    },
+    {
+      "file": "05_源码/hardmine/train_hard2.py",
+      "size_MB": 0.0
+    },
+    {
+      "file": "05_源码/track_filter/eval_all_val.py",
+      "size_MB": 0.0
+    },
+    {
+      "file": "05_源码/track_filter/eval_vs_gt.py",
+      "size_MB": 0.0
+    },
+    {
+      "file": "05_源码/track_filter/run_demo.py",
+      "size_MB": 0.01
+    },
+    {
+      "file": "05_源码/track_filter/track_filter.py",
+      "size_MB": 0.02
+    }
+  ]
+}
